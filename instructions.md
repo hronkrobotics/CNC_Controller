@@ -114,6 +114,10 @@ First-boot WiFi: AP `CNC-Pendant` — change `cnc12345` before a public demo.
 
 The four 4010 openings take PETG mesh grills that are **printed flat, then formed over a mold with a heat gun**. They are not CNC-cut and not pressed in a heated platen. Mold and grill geometry: [`cad/Fan_Grill_Parts.step`](cad/Fan_Grill_Parts.step).
 
+![Thermoforming the fan grills: formed grills on the box, the exploded mold stack, and a section through the mold in the forming position](docs.md/images/diagram-thermoform.png)
+
+The flat print (4 mm frame, 3 mm mesh) sits between the **tray** and the **clamp**, located by Ø2.6 mm pins at the five corners. Pressing the clamp down onto the tray floor holds the frame flat in its counterbore while the tray's dome stretches the heated mesh **5.5 mm** out through the clamp window.
+
 This process is much easier to get right from a video than from a paragraph. **[Uncle Jessy](https://www.youtube.com/@UncleJessy)** walked the same method — print a mesh flat, heat it slowly, press it into a printed mold — in *[I Printed This Flat Then Bent It Into 3D!](https://www.youtube.com/watch?v=TsG89NgZJO8)*. That tutorial is excellent; follow it for heat, distance, and how hard to press. Credit to him for documenting the technique so clearly.
 
 A few notes specific to this box:
